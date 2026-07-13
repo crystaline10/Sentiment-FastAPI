@@ -3,5 +3,5 @@ uvicorn
 pandas
 joblib
 pydantic
-
+scikit-learn
 
