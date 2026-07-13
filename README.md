@@ -73,13 +73,17 @@ http://127.0.0.1:8000/docs
 ## Build the Docker image
 Use the following command to build the Docker image:
 
+```bash
 docker build -t sentiment-api .
+```
 
 ### Run the Docker container
 
 Start the container and map port 8000 from the container to port 8000 on your computer:
 
+```bash
 docker run -p 8000:8000 sentiment-api
+```
 
 Once the container is running, the API can be accessed at:
 
